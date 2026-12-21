@@ -13,10 +13,10 @@
 ###
 
 <p align="left">
-  .....Building software solutions and exploring AI applications<br>
+  Building software solutions and exploring AI applications<br>
   📚 Currently working on software solutions at <strong>ZenoTekk</strong> and AI-assisted healthcare technology through <strong>Ubuzima Connect</strong><br>
   🎓 BSc (Hons) Software Engineering, specialising in Machine Learning — African Leadership University (First Class Honours)<br>
-  uhmm Interests: Full-Stack Development, Backend Engineering, AI and Machine Learning<br>
+  Interests: Full-Stack Development, Backend Engineering, AI and Machine Learning<br>
   💬 Feel free to reach out — always happy to connect
 </p>
 
